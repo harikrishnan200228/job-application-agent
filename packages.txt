@@ -1,0 +1,4 @@
+# System packages for HuggingFace Spaces
+# Required for Playwright headless Chromium
+chromium-browser
+chromium-driver
